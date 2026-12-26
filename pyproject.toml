@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "banner-integrity-qa"
+version = "0.1.0"
+description = "Local product-banner preflight checks for pixel integrity, discount math, and mobile legibility"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.1,<14"]
+license = {text = "MIT"}
+readme = "README.md"
+
+[project.scripts]
+banner-qa = "banner_qa:main"
+
+[tool.setuptools]
+py-modules = ["banner_qa", "make_demo"]
